@@ -39,9 +39,9 @@ Durante la reunión de planificación del sprint, el scrum master asignado, adem
 -Asegurar que el propietario del producto presenta la correspondiente pila del producto, así como favorecer el diálogo entre los desarrolladores y este último, permitiendo de este modo alcanzar un acuerdo en términos de lo que deberá incluir el respectivo incremento.
 -Asegurar que todas las decisiones tomadas han sido de carácter realista.
 -Cuando finaliza la reunión, deberán estar determinados correctamente los objetivos, las tareas, la duración y la “definición de hecho” del sprint.
-##Scrum diario
+## Scrum diario
 Breve reunión diaria en la que el equipo se pone al día. El protocolo más frecuente es que cada miembro informe de lo realizado el día anterior, lo que tiene previsto hacer a continuación y si prevé algún impedimento. Los responsables son los desarrolladores.
 ## Revisión del sprint
 Análisis e inspección del “incremento”
-##Retrospectiva del sprint 
+## Retrospectiva del sprint 
 Reunión al finalizar el sprint en la que el equipo analiza aspectos de su forma de trabajo y crea un plan de mejoras, para aplicarlo en la siguiente iteración.
