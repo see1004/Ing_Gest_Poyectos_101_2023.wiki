@@ -1,12 +1,12 @@
 Somos el equipo de trabajo 101 de la Universidad de Burgos del Grado de Ingeniería de la Salud 2022/2023
 
-Jorge Bermejo Sacristán (@jbs1009)
-Samuel Espiño Encinas (@see1004)
-Lucía Gil Aire(@itslxcy)
-Daniel Marrón Alcalde (@dma1009)
-Sara Meda López (@sml1010)
-Lydia Ortiz Hernando (@loh1002)
-Alvar Tomás Ortiz Ruiz (@AlvarTOrtiz)
+Jorge Bermejo Sacristán (@jbs1009),
+Samuel Espiño Encinas (@see1004),
+Lucía Gil Aire(@itslxcy),
+Daniel Marrón Alcalde (@dma1009),
+Sara Meda López (@sml1010),
+Lydia Ortiz Hernando (@loh1002),
+Alvar Tomás Ortiz Ruiz (@AlvarTOrtiz),
 
 
 
