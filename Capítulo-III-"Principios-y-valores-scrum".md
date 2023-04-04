@@ -131,7 +131,7 @@ Los artefactos facilitan el desarrollo de los principios ágiles.
 
 - _Mejora continua:_ Se analiza no el incremento, sino los métodos de trabajo empleados por el equipo, para decidir qué mantener y qué modificar o eliminar. 
 
-# Prácticas para flexibilizar scurm 
+# Prácticas para flexibilizar scrum 
 
 Las prácticas más empleadas en la formación inicial del marco scrum son el gráfico burn down y la estimación de póquer. 
 
