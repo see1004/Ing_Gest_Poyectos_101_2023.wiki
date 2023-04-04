@@ -174,6 +174,3 @@ También denominado gráfico burn up, muestra la evolución prevista del proyect
 **Diagramas para retrospectivas: espina de pez y árbol**
 
 Conocidos generalmente como “diagramas de Ishikawa”, “de cola de pescado”, “de causa-efecto” o “de Grandal”, estos diagramas buscan presentar de forma muy clara y visual las posibles causas y motivos por los que se produce un problema o que generan un inconveniente determinado. Cada una de estas grandes causas, podrá tener sus respectivas subcausas. Generalmente, el diagrama consiste en una gran flecha que apunta al problema analizado. Varias flechas apuntan a la flecha principal, siendo estas las posibles causas. Las flechas más pequeñas que apuntan a las causas, serán las subcausas. Como resultado, se busca alcanzar conclusiones positivas desde el análisis de una situación problemática.
-
-
-***
