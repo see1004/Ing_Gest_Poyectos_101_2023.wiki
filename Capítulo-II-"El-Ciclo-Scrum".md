@@ -45,3 +45,10 @@ Breve reunión diaria en la que el equipo se pone al día. El protocolo más fre
 Análisis e inspección del “incremento”
 ## Retrospectiva del sprint 
 Reunión al finalizar el sprint en la que el equipo analiza aspectos de su forma de trabajo y crea un plan de mejoras, para aplicarlo en la siguiente iteración.
+
+# Medición y estimación ágil
+Es importante realizar una medición del tiempo empleado para desarrollar una estimación del tiempo que nos ocuparán los siguientes scripts. El grado de avance del proyecto se mide según el tiempo que queda pendiente, no el tiempo que ya se ha empleado.
+
+El «punto» o «punto de historia» es el tamaño relativo de tareas que se suele emplear, dependerá de la organización.
+
+El «tiempo ideal» es el tiempo de trabajo en condiciones ideales y el tiempo que tardará en realizarse la tarea.
