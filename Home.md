@@ -9,9 +9,6 @@ Lydia Ortiz Hernando (@loh1002),
 Alvar Tomás Ortiz Ruiz (@AlvarTOrtiz)
 
 
-
-
-
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
 
 Nuestras principales fuentes bibliográficas son:
