@@ -131,3 +131,48 @@ Los artefactos facilitan el desarrollo de los principios ágiles.
 
 - _Mejora continua:_ Se analiza no el incremento, sino los métodos de trabajo empleados por el equipo, para decidir qué mantener y qué modificar o eliminar. 
 
+# Prácticas para flexibilizar scurm 
+
+Las prácticas más empleadas en la formación inicial del marco scrum son el gráfico burn down y la estimación de póquer. 
+
+**Gráfico burn down**
+
+Es un gráfico de avance, actualizado diariamente por los desarrolladores, durante el sprint, para monitorizar el ritmo de avance. Es útil para la detección temprana de desviaciones que puedan comprometer la entrega al final del sprint. 
+En el eje Y representa los puntos de trabajo que aún faltan por realizar.
+En el eje X representa los días del sprint.
+
+**Estimación de póquer**
+
+Durante la estimación de póquer, cada uno de los miembros del equipo de desarrolladores tendrá en sus manos una baraja de cartas con la sucesión de Fibonacci, además del símbolo de infinito, una interrogación y una copa o taza de café. Haciendo uso de las mismas, podrán predecir o estimar de forma aproximada y subjetiva la complejidad o el esfuerzo que requerirá una determinada tarea, donde el infinito presenta la necesidad de dividir una tarea en subtareas debido a su elevada complejidad, la interrogación indica indecisión y la de la bebida sugiere tomarse un descanso. Una vez todos los desarrolladores han desvelado su carta, aquellas que presentan el mayor y el menor valor, deberán exponer al resto del equipo el motivo de su elección, para, posteriormente, repetir el proceso de votación. De este modo, se evitan discusiones que vician el ambiente de trabajo.
+
+**Estimación sin puntos de historia**
+
+En muchos casos, los puntos de historia a la hora de estimar una carga de trabajo, pueden ser interpretados erróneamente, ya que son relativos y dependen del contexto de cada equipo. Además, pueden generar tensiones entre los equipos, que podrían acumular puntos a modo de competición, dejando a un lado la colaboración y perjudicando seriamente el desarrollo del proyecto. Es por ello que se plantean sistemas de estimación sin puntos de historia, tales como clasificar cada historia del sprint según su tamaño siguiendo las tallas de ropa o, sencillamente, etiquetas como “tamaño adecuado, grande, o pequeño”. De este modo se pueden identificar cuellos de botellas y prever impedimentos.
+
+**#NoEstimates**
+
+Algunos equipos de desarrollo bien experimentados en trabajar acorde a las metodologías ágiles, rehúsan a emplear técnicas de estimación, suponiendo asi buscar otras formas de sincronizar las entregas.
+Estimación en la pared
+Utilizando papeles adhesivos, permite apreciar en un golpe de vista las historias de usuario de la pila del producto. El equipo de desarrolladores coloca más a la derecha en la pared las tareas de mayor tamaño, mientras que el propietario del producto coloca más arriba las tareas de prioridad más elevada.
+
+**Kanban**
+
+De un modo similar a la técnica de estimación en la pared, las tareas en formato de papel adhesivo son colocadas sobre un tablero que, generalmente, seguirá las divisiones “Pendiente”, “En curso” y “Hecho”. Esto permite comunicarse al equipo de forma muy clara y visual, para poder mantener el ritmo. Al eliminar los hitos temporales, se evita la Ley de Parkinson (“el trabajo se expande hasta llenar el tiempo disponible para que se termine”). Sin embargo, podrían darse retrasos debido a la procrastinación y el perfeccionismo. Es por ello que mediante el sistema WIP (work in progress), se determinan la cantidad de tareas máximas que pueden realizarse simultáneamente.
+
+**Trabajo en pareja**
+
+Conocido también como pair programming, esta práctica resulta del trabajo simultáneo y coordinado de dos personas, que se van intercambiando los roles de ejecución y supervisión. Es empleada en casos en los cuales el resultado depende en principal medida del conocimiento de la persona que lo realiza.
+
+**Técnicas a prueba de errores**
+
+Para evitar que se produzcan errores en proyectos de programación ágil, se hace uso de este tipo de técnicas, donde previamente a realizar el propio código, se determinan y desarrollan las pruebas o tests que deberá pasar correctamente. Fuera del ámbito de la programación, se emplean también las técnicas denominadas poka-yoke y dispositivos andon, destinados a hacer imposible el error humano y resaltarlo de forma evidente en caso de que se produzca. Comunicación muy visual e inmediata con el equipo de desarrollo.
+
+**Gráfico de producto**
+
+También denominado gráfico burn up, muestra la evolución prevista del proyecto basándose en trabajos previos del equipo de desarrolladores. La estimación, que puede ser de carácter, pesimista, optimista o realista, se representa en un diagrama cartesiano formado por los valores de esfuerzo estimados y el tiempo medido en cantidad de sprints.
+
+**Diagramas para retrospectivas: espina de pez y árbol**
+
+Conocidos generalmente como “diagramas de Ishikawa”, “de cola de pescado”, “de causa-efecto” o “de Grandal”, estos diagramas buscan presentar de forma muy clara y visual las posibles causas y motivos por los que se produce un problema o que generan un inconveniente determinado. Cada una de estas grandes causas, podrá tener sus respectivas subcausas. Generalmente, el diagrama consiste en una gran flecha que apunta al problema analizado. Varias flechas apuntan a la flecha principal, siendo estas las posibles causas. Las flechas más pequeñas que apuntan a las causas, serán las subcausas. Como resultado, se busca alcanzar conclusiones positivas desde el análisis de una situación problemática.
+
+
