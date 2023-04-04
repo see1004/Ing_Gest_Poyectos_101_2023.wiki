@@ -4,7 +4,7 @@
 # Implicación de los miembros de un proyecto software
 
 ## Comprometidos: 
-### intervienen directamente en el proyecto.
+### Intervienen directamente en el proyecto.
 
 ## Implicados: 
-### otras partes interesadas, como dirección, gerencia, comerciales, marketing, operadores del sistema que se desarrolla, soporte a usuarios, etc.
+### Otras partes interesadas, como dirección, gerencia, comerciales, marketing, operadores del sistema que se desarrolla, soporte a usuarios, etc.
