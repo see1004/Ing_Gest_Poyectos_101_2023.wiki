@@ -21,7 +21,7 @@ Es quien toma las decisiones del cliente y desarrollos internos para la propia e
 Gestiona y facilita la ejecución de las reglas del Scrum.
 
 ***
-# Algunos elementos y artefactos del modelo de gestión Scrum Master
+# Elementos y artefactos del modelo de gestión Scrum Master
 ## La pila del producto
 El objetivo de la pila del producto es describir el estado que tendrá el producto en el futuro y que muestra la visión compartida por el equipo.
 Se conoce como “pila del producto” el conjunto de objetivos, funcionalidades y requisitos marcados por el cliente que deben ser llevados a cabo durante la realización del proyecto, ordenados según su prioridad. Estas indicaciones se denominan “historias de usuario”. Dado que se trata de un artefacto dinámico, esto permitirá adaptar y evolucionar los contenidos de las misma en función de las circunstancias cambiantes a las que se enfrente el desarrollo del producto. 
