@@ -14,9 +14,6 @@ Otras partes interesadas, como dirección, gerencia, comerciales, marketing, ope
 ## Desarrollador 
 Construye el producto (3-9 personas), realiza el incremento en cada sprint y trabaja en equipo con responsabilidad compartida.
 
-***
-
-
 ## Propietario del producto 
 Es quien toma las decisiones del cliente y desarrollos internos para la propia empresa.(1 max.)
 
