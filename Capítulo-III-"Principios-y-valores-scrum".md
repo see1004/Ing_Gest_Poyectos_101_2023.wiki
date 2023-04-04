@@ -1,3 +1,4 @@
+
 # Principios
 
 Es necesario tener unos principios y valores bien alineados con las prácticas y herramientas que utilizamos, ya que las prácticas no son procesos y no debemos centrarnos solo en las herramientas. 
