@@ -6,7 +6,7 @@ Lucía Gil Aire(@itslxcy),
 Daniel Marrón Alcalde (@dma1009),
 Sara Meda López (@sml1010),
 Lydia Ortiz Hernando (@loh1002),
-Alvar Tomás Ortiz Ruiz (@AlvarTOrtiz),
+Alvar Tomás Ortiz Ruiz (@AlvarTOrtiz)
 
 
 
