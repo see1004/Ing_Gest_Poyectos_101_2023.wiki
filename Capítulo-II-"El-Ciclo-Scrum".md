@@ -3,23 +3,23 @@
 ***
 # Implicación de los miembros de un proyecto software
 
-## Comprometidos: 
+## Comprometidos
 Intervienen directamente en el proyecto.
 
-## Implicados: 
+## Implicados 
 Otras partes interesadas, como dirección, gerencia, comerciales, marketing, operadores del sistema que se desarrolla, soporte a usuarios, etc.
 
 
 ***
 ***
 # Roles del proyecto
-## Desarrollador: 
+## Desarrollador 
 Construye el producto (3-9 personas), realiza el incremento en cada sprint y trabaja en equipo con responsabilidad compartida.
 
-## Propietario del producto: 
+## Propietario del producto 
 Es quien toma las decisiones del cliente y desarrollos internos para la propia empresa.(1 max.)
 
-## Scrum master: 
+## Scrum master 
 Gestiona y facilita la ejecución de las reglas del Scrum.
 
 ***
