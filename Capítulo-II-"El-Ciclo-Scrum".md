@@ -40,7 +40,7 @@ Durante la reunión de planificación del sprint, el scrum master asignado, adem
 ## Scrum diario
 Breve reunión diaria en la que el equipo se pone al día. El protocolo más frecuente es que cada miembro informe de lo realizado el día anterior, lo que tiene previsto hacer a continuación y si prevé algún impedimento. Los responsables son los desarrolladores.
 ## Revisión del sprint
-Análisis e inspección del “incremento”
+Análisis e inspección del “incremento”. A esta reunión acuden tanto el equipo scrum como todas las partes interesadas. De este modo, los desarrolladores implicados informan y exponen las historias de usuario llevadas a cabo con éxito, así como aquellas que hayan sido ligeramente modificadas y las que no haya sido posible realizar. Asimismo, las partes interesadas en el producto, aportan nuevas sugerencias y preguntas.
 ## Retrospectiva del sprint 
 Reunión al finalizar el sprint en la que el equipo analiza aspectos de su forma de trabajo y crea un plan de mejoras, para aplicarlo en la siguiente iteración.
 
