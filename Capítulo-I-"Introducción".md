@@ -7,7 +7,7 @@ La gestión ágil surge como alternativa a la gestión predictiva, que se enfoca
 ## 1. Factor Humano
 Aquello que más debemos valorar en nuestro proyecto no son los procesos ni las herramientas, sino el factor humano: los individuos y sus interacciones.
 ## 2. Software Funcional y Documentación
-Así mismo, se valora el software funcional por encima de la documentación exhaustiva. La documentación es importante a la vez que, en la mayoría de casos, obligatoria, pero el Manifiesto Ágil afirma que en muchos casos la documentación entorpece un proyecto retrasando este entre productos burocráticos. Por ello, lo ideal es presentar la menor documentación posible.
+Así mismo, se valora el software funcional por encima de la documentación exhaustiva. La documentación es importante a la vez que, en la mayoría de casos, obligatoria, pero el Manifiesto Ágil afirma que en muchos casos la documentación entorpece un proyecto retrasando este por los procesos burocráticos. Por ello, lo ideal es presentar la menor documentación posible.
 ## 3. Relación proveedor-cliente.
 Continuando con las afirmaciones dentro del Manifiesto: Se valora más la negociación con el cliente (incluyéndolo en el desarrollo del proyecto, escuchando sus sugerencias…) que una relación meramente contractual en la que se deben establecer una serie de condiciones cerradas que en muchos casos, en caso de proyectos tecnológicos, no serán posibles debido a su continua evolución.
 ## 4. Flexibilidad frente a cambios.
