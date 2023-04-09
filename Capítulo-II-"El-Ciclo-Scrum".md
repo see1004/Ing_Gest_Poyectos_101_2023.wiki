@@ -49,4 +49,4 @@ Es importante realizar una medición del tiempo empleado para desarrollar una es
 
 El «punto» o «punto de historia», que es el tamaño relativo de tareas que se suele emplear, dependerá de la organización. Así, se puede comparar o estimar el tamaño y/o la dificultad de una tarea respecto a otra ya conocida.
 
-El «tiempo ideal» es el tiempo de trabajo en condiciones ideales y el tiempo que tardará en realizarse la tarea. Es por ello que no deberá ser confundido con el "tiempo real", en el cual, además de carga de trabajo estimada, será necesario tener en cuenta la presencia de inevitables distracciones e impedimentos, que resulten en emplear una cantidad de tiempo mayor a la estimada en condiciones ideales.
+El «tiempo ideal» es el tiempo de trabajo en condiciones ideales y el tiempo que tardará en realizarse la tarea. Es por ello que no deberá ser confundido con el «tiempo real», en el cual, además de carga de trabajo estimada, será necesario tener en cuenta la presencia de inevitables distracciones e impedimentos, que resulten en emplear una cantidad de tiempo mayor a la estimada en condiciones ideales.
