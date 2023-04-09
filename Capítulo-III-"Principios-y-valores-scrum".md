@@ -39,7 +39,7 @@ Los principios son el soporte de las prácticas; los valores, de la cultura. Es 
 
 **Personas sobre procesos**
 
-> La inteligencia colectiva del equipo, su conocimiento táctico, es responsable directa de la calidad del producto. 
+> La inteligencia colectiva del equipo, su conocimiento táctico, es responsable directo de la calidad del producto. 
 
 # Valores
 
