@@ -152,9 +152,7 @@ En muchos casos, los puntos de historia a la hora de estimar una carga de trabaj
 
 **#NoEstimates**
 
-Algunos equipos de desarrollo bien experimentados en trabajar acorde a las metodologías ágiles, rehúsan a emplear técnicas de estimación, suponiendo asi buscar otras formas de sincronizar las entregas.
-Estimación en la pared
-Utilizando papeles adhesivos, permite apreciar en un golpe de vista las historias de usuario de la pila del producto. El equipo de desarrolladores coloca más a la derecha en la pared las tareas de mayor tamaño, mientras que el propietario del producto coloca más arriba las tareas de prioridad más elevada.
+Algunos equipos de desarrollo bien experimentados en trabajar acorde a las metodologías ágiles, rehúsan de emplear técnicas de estimación, suponiendo así buscar otras formas de sincronizar las entregas. La estimación en la pared utilizando papeles adhesivos, permite apreciar en un golpe de vista las historias de usuario de la pila del producto. El equipo de desarrolladores coloca más a la derecha en la pared las tareas de mayor tamaño, mientras que el propietario del producto coloca más arriba las tareas de prioridad más elevada.
 
 **Kanban**
 
