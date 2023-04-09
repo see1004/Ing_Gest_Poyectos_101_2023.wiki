@@ -104,7 +104,7 @@ Los artefactos facilitan el desarrollo de los principios ágiles.
 
 **Sprint**
 
-- _Mejora continua:_ El ritmo de avance en interacciones breves facilita identificar hitos en los que pararse a reflexionar sobre cómo mejorar la calidad del producto y de los sistemas de trabajo. 
+- _Mejora continua:_ El ritmo de avance en interaciones breves facilita identificar hitos en los que pararse a reflexionar sobre cómo mejorar la calidad del producto y de los sistemas de trabajo. 
 
 - _Desarrollo iterativo e incremental:_ Es la unidad básica de tiempo durante la que se construye cada incremento, por tanto el engranaje en torno al que gira todo el desarrollo. 
 
