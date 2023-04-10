@@ -23,9 +23,7 @@ Gestiona y facilita la ejecución de las reglas del Scrum.
 El objetivo de la pila del producto es describir el estado que tendrá el producto en el futuro y que muestra la visión compartida por el equipo.
 Se conoce como “pila del producto” al conjunto de funcionalidades, correcciones y mejoras, marcadas por el cliente y demás partes interesadas, que deben ser llevadas a cabo durante la realización del proyecto, ordenados según su prioridad y que serán implementadas en los sucesivos sprints. Estas indicaciones se denominan “historias de usuario”. Dado que se trata de un artefacto dinámico, esto permitirá adaptar y evolucionar los contenidos de la misma en función de las circunstancias cambiantes a las que se enfrente el desarrollo del producto. 
 ## Historias de usuario 
-Las historias de usuario de la pila del producto que pueden ser incorporadas a un sprint son aquellas que están definidas, preestimadas, son asumibles por sí mismas en un único sprint y de las cuales se han establecido los criterios para considerarlas terminadas. Se las conoce con el término “preparadas” o "ready". 
-## Reunión de planificación
-Durante la reunión de planificación del sprint, el cliente colaborará con el equipo de desarrollo para determinar las historias de usuario que serán incorporadas al finalizar el sprint en cuestión.
+Las historias de usuario de la pila del producto que pueden ser incorporadas a un sprint son aquellas que están definidas, preestimadas, son asumibles por sí mismas en un único sprint y de las cuales se han establecido los criterios para considerarlas terminadas. Se las conoce con el término “preparadas” o "ready".
 ## La pila del sprint
 Lista de todas las tareas necesarias para construir las historias de usuario que se van a realizar en un sprint. Será útil para tener una comunicación visual sobre el avance del sprint. Se deben mostrar la lista de tareas, los responsables de cada tarea, el estado en el que se encuentran estas… Esta solamente podrá ser modificada o actualizada por los propios desarrolladores del producto.
 ## El incremento
