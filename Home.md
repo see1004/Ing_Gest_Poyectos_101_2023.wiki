@@ -8,6 +8,7 @@ Sara Meda López (@sml1010),
 Lydia Ortiz Hernando (@loh1002),
 Alvar Tomás Ortiz Ruiz (@AlvarTOrtiz)
 
+Aquí se enlaza un archivo con un resumen y unos esquemas del proyecto: https://drive.google.com/file/d/1yEkdwZ65fr-5GLTaS090X_3yeyY_se1_/view?usp=sharing
 
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
 
