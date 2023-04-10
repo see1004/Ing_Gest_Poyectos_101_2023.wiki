@@ -85,3 +85,6 @@ Puede realizarse con una producción basada en procesos (ingeniería concurrente
 Usa recursos de la gestión ágil (solapamiento de fases,equipos multidisciplinares e interacciones de mejora)Se centra en la calidad de los procesos.
 ### Agilidad
 Elimina tareas administrativo-burocráticas Usado en las empresas del conocimientoSe centra en el conocimiento propio de las personas
+# Diferenciar prácticas de principios y de valores.
+Para poder trabajar bien con scrum, es recomendable leerse el manual, con los roles y eventos que lo estructuran.
+Es importante saber diferenciar entre ingeniería concurrente y agilidad.Y cuando se consiga un flujo de avance iterativo ya podríamos apoyarnos en los principios y valores de scrum,adaptándose al proyecto que tenemos entre manos.Las empresas ágiles adaptan estas prácticas.
