@@ -37,3 +37,20 @@ El cuarto de los valores definidos en El Manifiesto Ágil, decía “Valoramos m
 11. Los equipos deben auto organizarse para tener buenos resultados.
 
 12. El equipo comenta cada poco tiempo como quieren seguir con el proyecto.
+
+# SCRUM
+## Origen
+Scrum se caracteriza por que sus equipos son autónomos y están autogestionados,que trabajan juntos poco a poco de forma simultánea, fijándose en la creatividad de los procesos empleados.
+
+La palabra Scrum viene de un término del rugby, que es una formación en la que todos los jugadores participan unidos.
+
+Este término se asentó en el Japón de los 80 , dándole el significado de un trabajo en equipos autogestionados, que habían observado en las fábricas más exitosas.Finalmente esta palabra se aplicó en la industria del software.Recientemente se han añadido a la técnica las reuniones entre desarrolladores.
+
+Los límites del scrum no están definidos,porque esta técnica va cambiando y evolucionando con el tiempo.Pero su esencia final no cambia,debe servir para ayudar a equipos a producir de forma organizada y fluida.
+# Desmontando la gestión de proyectos
+## Desarrollo
+### Desarrollo completo
+Desde el principio del proyecto se determina el objetivo de forma completa y detallada. Partiendo de esto se organizan las tareas, recursos y agenda de trabajo. A lo largo del proyecto se comprueba que se esté cumpliendo lo previsto.
+
+### Desarrollo incremental
+Lo que se desea obtener al final del proyecto no está definido,se va completando durante el desarrollo con dos tácticas:
